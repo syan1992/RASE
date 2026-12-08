@@ -4,7 +4,7 @@
 
 RASE enables fine-grained molecular property editing through retrieval-augmented, query-specific activation steering of a frozen molecular editor.
 
-![Overview of RASE](assets/RASE_intro.png)
+![Overview of RASE](RASE_intro.png)
 
 ## Citation
 
