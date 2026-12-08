@@ -1,10 +1,5 @@
 # Retrieval-Augmented Activation Steering for Fine-Grained Molecule Editing
 
-Yan Sun, Bochen Dong, Lianghong Chen, and Pingzhao Hu  
-Western University
-
-**AAAI 2027** (camera-ready version forthcoming)
-
 ## Overview
 
 RASE enables fine-grained molecular property editing through retrieval-augmented, query-specific activation steering of a frozen molecular editor.
